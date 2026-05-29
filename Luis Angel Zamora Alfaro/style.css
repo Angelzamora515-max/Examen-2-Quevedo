@@ -1,11 +1,16 @@
 .menu {
+    margin: 0;
     display: flex;
     justify-content: center;
-    background-color: #bf0e0e;
+    background-color: #101a66;
     padding: 10px;
     margin: 0;
     list-style: none;
-    border-radius: 0%;
+    border width: 7px;
+    border-color: rgb(9, 15, 188);
+    border-style: solid;    
+    flex-direction:right;
+
 
 }
 
@@ -20,8 +25,9 @@
     margin: 80px;
     margin-top: 80px;
     margin-bottom: 80px;
-    padding: 1%;
+    padding: 59px;
     border-color: rgb(9, 15, 188);
-    border-width: 7px;
+    border-width: 9px;
     border-style: solid;
+
 }
