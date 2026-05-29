@@ -1,0 +1,27 @@
+.menu {
+    display: flex;
+    justify-content: center;
+    background-color: #bf0e0e;
+    padding: 10px;
+    margin: 0;
+    list-style: none;
+    border-radius: 0%;
+
+}
+
+
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #2deded;
+    margin: 80px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    padding: 1%;
+    border-color: rgb(9, 15, 188);
+    border-width: 7px;
+    border-style: solid;
+}
